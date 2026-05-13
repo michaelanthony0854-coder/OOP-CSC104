@@ -19,10 +19,10 @@ class Savings(Account):
 
     # Test the Savings Account
 print("___Savings account___")
-savings = Savings("Alice", 1000)
+savings = Savings("Alice", 2500)
 print(f"Initial balance: {savings.get_balance()}")
-savings.deposit(500)
-savings.withdraw(200)
+savings.deposit(700)
+savings.withdraw(300)
 savings.apply_interest()
 
 
